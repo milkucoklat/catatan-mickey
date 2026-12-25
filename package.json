@@ -1,0 +1,13 @@
+{
+  "name": "blog-pribadi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lokal": "node lokal.mjs",
+    "build": "node build.mjs",
+    "tulis": "node tulis.mjs"
+  },
+  "dependencies": {
+    "marked": "18.4.4"
+  }
+}
