@@ -1,31 +1,34 @@
-# Panduan blog
+# Panduan jurnal
 
-## Alamat
-
-- Blog: https://milkucoklat.github.io/catatan-mickey/
+- Jurnal: https://milkucoklat.github.io/catatan-mickey/
 - File: https://github.com/milkucoklat/catatan-mickey
 
-Setiap perubahan di branch `main` ditayangkan otomatis. Prosesnya bisa dilihat di tab **Actions**. Kalau gagal, pastikan **Settings > Pages > Source** diatur ke **GitHub Actions**.
+Repository dan situs ini publik, jadi semua isinya bisa dilihat orang, termasuk draf dan riwayat catatan yang sudah dihapus.
 
-Repository ini publik, jadi semua file di dalamnya, termasuk draf, bisa dilihat orang.
+## Menulis catatan
 
-## Menulis
+1. Buka folder [tulisan](https://github.com/milkucoklat/catatan-mickey/tree/main/tulisan), lalu **Add file > Create new file**.
+2. Beri nama tanggal hari ini, misalnya `2026-12-25.md`.
+3. Langsung tulis isinya, lalu **Commit changes**.
 
-- **Dari browser atau HP:** buka folder `tulisan` di GitHub, klik **Add file > Create new file**, beri nama `judul-tulisan.md`, lalu **Commit changes**. Blog diperbarui sendiri.
-- **Dari laptop:** `npm run tulis "Judul tulisan"`, edit filenya, lalu `git add .`, `git commit -m "Tulisan baru"`, `git push`.
+Selebihnya opsional:
 
-Format file dan contekannya ada di `tulisan/cara-menulis-di-blog-ini.md`.
+- **Judul:** tulis `# Judulnya` di baris pertama.
+- **Lebih dari satu catatan sehari:** `2026-12-25-2.md`.
+- **Belum mau tampil di situs:** awali nama file dengan garis bawah, `_2026-12-25.md`.
+- **Foto:** taruh di folder `gambar`, lalu tulis `![Keterangan](gambar/foto.jpg)`.
+- **Tebal dan miring:** `**tebal**`, `*miring*`.
 
-## Melihat di laptop
+Kalau catatan tidak muncul, cek tab **Actions**. Biasanya karena nama filenya tidak diawali tanggal.
 
-Jalankan `npm install` sekali, lalu `npm run lokal`, dan buka http://localhost:4321.
+## Dari laptop
 
-## Mengubah tampilan dan isi
+Jalankan `npm install` sekali. Setelah itu `npm run tulis` membuat file untuk hari ini, dan `npm run lokal` menampilkan jurnal di http://localhost:4321.
+
+## Mengubah
 
 | Yang diubah | Filenya |
 |---|---|
-| Nama blog, penulis, deskripsi | `pengaturan.json` |
+| Nama jurnal | `pengaturan.json` |
 | Halaman Tentang | `halaman/tentang.md` |
-| Halaman baru | tambah file `.md` di `halaman`, otomatis masuk menu |
-| Warna | bagian atas `gaya.css` |
-| Gambar sampul | `ilustrasi.mjs` |
+| Warna dan huruf | `gaya.css` |

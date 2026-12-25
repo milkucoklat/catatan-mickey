@@ -1,8 +1,3 @@
----
-judul: Tentang
-ringkasan: Tentang penulis blog ini.
----
+# Tentang
 
-Halo, saya Mickey. Blog ini tempat saya menulis hal-hal yang ingin saya simpan dan bagikan.
-
-*Perkenalan lengkapnya menyusul.*
+Halo, saya Mickey. Ini jurnal saya.

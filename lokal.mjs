@@ -18,7 +18,7 @@ const JENIS = {
 let antrean = Promise.resolve();
 const bangun = () =>
   (antrean = antrean.then(() => build({ url })).then(
-    (n) => console.log(`${n} tulisan siap. Buka ${url}`),
+    (n) => console.log(`${n} catatan siap. Buka ${url}`),
     (e) => console.error(`Gagal: ${e.message}`),
   ));
 await bangun();
